@@ -1,31 +1,13 @@
 # Ethereum addresses: 2,000 to <20,000 ETH (Part 4/4)
 
-**Updated:** `2026-11-30 09:53:11 UTC`  
-**Addresses in this page:** `49`  
-**Addresses in this range:** `3,049`
+**Updated:** `2026-12-01 17:25:14 UTC`  
+**Addresses in this page:** `31`  
+**Addresses in this range:** `3,031`
 
 [Balance ranges](../../README.md) | [Previous](part-003.md)
 
 | Address | Balance (ETH) | Link |
 | :--- | ---: | :--- |
-| `0x86E3fE86E93da486b14266eadF056cbfA4D91443` | 2000 | [view](https://etherscan.io/address/0x86E3fE86E93da486b14266eadF056cbfA4D91443) |
-| `0xD9Ec2efe99fF5Cf00D03A8317B92A24AeF441f7E` | 2000 | [view](https://etherscan.io/address/0xD9Ec2efe99fF5Cf00D03A8317B92A24AeF441f7E) |
-| `0x76331e30796CE664B2700e0D4153700EDC869777` | 2000 | [view](https://etherscan.io/address/0x76331e30796CE664B2700e0D4153700EDC869777) |
-| `0xFf0E2fec304207467e1E3307F64cBF30Af8fd9Cd` | 2000 | [view](https://etherscan.io/address/0xFf0E2fec304207467e1E3307F64cBF30Af8fd9Cd) |
-| `0x28868324337e11bA106cB481da962F3a8453808D` | 2000 | [view](https://etherscan.io/address/0x28868324337e11bA106cB481da962F3a8453808D) |
-| `0xFCada300283f6BcC134a91456760B0D77DE410e0` | 2000 | [view](https://etherscan.io/address/0xFCada300283f6BcC134a91456760B0D77DE410e0) |
-| `0xf3bE99b9103ce7550aa74fF1Db18e09DFe32E005` | 2000 | [view](https://etherscan.io/address/0xf3bE99b9103ce7550aa74fF1Db18e09DFe32E005) |
-| `0x25b78c9FAd85B43343f0BFcD0faC11C9949ca5eB` | 2000 | [view](https://etherscan.io/address/0x25b78c9FAd85B43343f0BFcD0faC11C9949ca5eB) |
-| `0x949F8c107Bc7F0ACeaA0f17052aaDbD2f9732B2E` | 2000 | [view](https://etherscan.io/address/0x949F8c107Bc7F0ACeaA0f17052aaDbD2f9732B2E) |
-| `0xeA60549Ec7553F511D2149f2D4666CBD9243d93c` | 2000 | [view](https://etherscan.io/address/0xeA60549Ec7553F511D2149f2D4666CBD9243d93c) |
-| `0x425C338a1325e3a1578eFa299E57d986eb474F81` | 2000 | [view](https://etherscan.io/address/0x425C338a1325e3a1578eFa299E57d986eb474F81) |
-| `0xa1f5b840140d5a9acef402ac3Cc3886a68Cad248` | 2000 | [view](https://etherscan.io/address/0xa1f5b840140d5a9acef402ac3Cc3886a68Cad248) |
-| `0x0469e8C440450b0E512626Fe817e6754a8152830` | 2000 | [view](https://etherscan.io/address/0x0469e8C440450b0E512626Fe817e6754a8152830) |
-| `0xD6e8E97aE9839b9Ee507eeDB28EDFB7477031439` | 2000 | [view](https://etherscan.io/address/0xD6e8E97aE9839b9Ee507eeDB28EDFB7477031439) |
-| `0x3485361Ee6Bf06EF6508ccd23D94641F814D3E2f` | 2000 | [view](https://etherscan.io/address/0x3485361Ee6Bf06EF6508ccd23D94641F814D3E2f) |
-| `0x38A3dCCf2FCfE0C91A2624BD0CBf88eE4a076c33` | 2000 | [view](https://etherscan.io/address/0x38A3dCCf2FCfE0C91A2624BD0CBf88eE4a076c33) |
-| `0xFC3D226bB36A58F526568857b0BB12d109eC9301` | 2000 | [view](https://etherscan.io/address/0xFC3D226bB36A58F526568857b0BB12d109eC9301) |
-| `0x0C8f66C6017bce5b20347204b602B743bad78d60` | 2000 | [view](https://etherscan.io/address/0x0C8f66C6017bce5b20347204b602B743bad78d60) |
 | `0x1bd28Cd5c78aeE51357C95c1ef9235e7C18bc854` | 2000 | [view](https://etherscan.io/address/0x1bd28Cd5c78aeE51357C95c1ef9235e7C18bc854) |
 | `0x0E3A28c1dFafb0505bDce19fE025f506a6D01ceB` | 2000 | [view](https://etherscan.io/address/0x0E3A28c1dFafb0505bDce19fE025f506a6D01ceB) |
 | `0x7640a37f8052981515BCe078dA93AFa4789b5734` | 2000 | [view](https://etherscan.io/address/0x7640a37f8052981515BCe078dA93AFa4789b5734) |
