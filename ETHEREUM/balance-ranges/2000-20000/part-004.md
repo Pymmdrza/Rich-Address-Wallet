@@ -1,13 +1,22 @@
 # Ethereum addresses: 2,000 to <20,000 ETH (Part 4/4)
 
-**Updated:** `2026-12-23 07:16:45 UTC`  
-**Addresses in this page:** `25`  
-**Addresses in this range:** `3,025`
+**Updated:** `2026-12-24 07:27:22 UTC`  
+**Addresses in this page:** `34`  
+**Addresses in this range:** `3,034`
 
 [Balance ranges](../../README.md) | [Previous](part-003.md)
 
 | Address | Balance (ETH) | Link |
 | :--- | ---: | :--- |
+| `0x38A3dCCf2FCfE0C91A2624BD0CBf88eE4a076c33` | 2000 | [view](https://etherscan.io/address/0x38A3dCCf2FCfE0C91A2624BD0CBf88eE4a076c33) |
+| `0xFC3D226bB36A58F526568857b0BB12d109eC9301` | 2000 | [view](https://etherscan.io/address/0xFC3D226bB36A58F526568857b0BB12d109eC9301) |
+| `0x0C8f66C6017bce5b20347204b602B743bad78d60` | 2000 | [view](https://etherscan.io/address/0x0C8f66C6017bce5b20347204b602B743bad78d60) |
+| `0x1bd28Cd5c78aeE51357C95c1ef9235e7C18bc854` | 2000 | [view](https://etherscan.io/address/0x1bd28Cd5c78aeE51357C95c1ef9235e7C18bc854) |
+| `0x0E3A28c1dFafb0505bDce19fE025f506a6D01ceB` | 2000 | [view](https://etherscan.io/address/0x0E3A28c1dFafb0505bDce19fE025f506a6D01ceB) |
+| `0x7640a37f8052981515BCe078dA93AFa4789b5734` | 2000 | [view](https://etherscan.io/address/0x7640a37f8052981515BCe078dA93AFa4789b5734) |
+| `0x3B6e814f770748a7C3997806347605480A3FD509` | 2000 | [view](https://etherscan.io/address/0x3B6e814f770748a7C3997806347605480A3FD509) |
+| `0x2339e9492870AFeA2537f389aC2F838302A33c06` | 2000 | [view](https://etherscan.io/address/0x2339e9492870AFeA2537f389aC2F838302A33c06) |
+| `0x19ECF2ABf40C9E857b252fE1DBfD3d4c5D8f816e` | 2000 | [view](https://etherscan.io/address/0x19ECF2ABf40C9E857b252fE1DBfD3d4c5D8f816e) |
 | `0x97D9e46a7604d7b5A4ea4EE61a42b3D2350FC3ED` | 2000 | [view](https://etherscan.io/address/0x97D9e46a7604d7b5A4ea4EE61a42b3D2350FC3ED) |
 | `0x08da3a7a0f452161cfBCeC311Bb68ebFDee17E88` | 2000 | [view](https://etherscan.io/address/0x08da3a7a0f452161cfBCeC311Bb68ebFDee17E88) |
 | `0xF1624D980B65336FEAC5A6D54125005cFcf2aACB` | 2000 | [view](https://etherscan.io/address/0xF1624D980B65336FEAC5A6D54125005cFcf2aACB) |
