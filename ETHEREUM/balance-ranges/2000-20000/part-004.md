@@ -1,14 +1,13 @@
 # Ethereum addresses: 2,000 to <20,000 ETH (Part 4/4)
 
-**Updated:** `2026-12-26 07:17:34 UTC`  
-**Addresses in this page:** `69`  
-**Addresses in this range:** `3,069`
+**Updated:** `2026-12-27 07:16:57 UTC`  
+**Addresses in this page:** `68`  
+**Addresses in this range:** `3,068`
 
 [Balance ranges](../../README.md) | [Previous](part-003.md)
 
 | Address | Balance (ETH) | Link |
 | :--- | ---: | :--- |
-| `0xbDCE3675961Fa31C1bCa64F31da8C6aa487964B5` | 2000 | [view](https://etherscan.io/address/0xbDCE3675961Fa31C1bCa64F31da8C6aa487964B5) |
 | `0x377840f973c919D01e7EeAA09632DD9B45Ff9d94` | 2000 | [view](https://etherscan.io/address/0x377840f973c919D01e7EeAA09632DD9B45Ff9d94) |
 | `0x0A1EeEeE307894e9f9463cB660fB40416f23Cf4e` | 2000 | [view](https://etherscan.io/address/0x0A1EeEeE307894e9f9463cB660fB40416f23Cf4e) |
 | `0x19986fcFbC5ef9b9e377fA8429C5A8D215cbE814` | 2000 | [view](https://etherscan.io/address/0x19986fcFbC5ef9b9e377fA8429C5A8D215cbE814) |
