@@ -1,13 +1,16 @@
 # Ethereum addresses: 2,000 to <20,000 ETH (Part 4/4)
 
-**Updated:** `2026-12-27 07:16:57 UTC`  
-**Addresses in this page:** `68`  
-**Addresses in this range:** `3,068`
+**Updated:** `2026-12-28 08:08:22 UTC`  
+**Addresses in this page:** `71`  
+**Addresses in this range:** `3,071`
 
 [Balance ranges](../../README.md) | [Previous](part-003.md)
 
 | Address | Balance (ETH) | Link |
 | :--- | ---: | :--- |
+| `0x81a3bC76D53eaee7037579b823592F07000C4629` | 2000 | [view](https://etherscan.io/address/0x81a3bC76D53eaee7037579b823592F07000C4629) |
+| `0x3804aED71B99a6C07C9396bF8BbD3a84E5e0c1bE` | 2000 | [view](https://etherscan.io/address/0x3804aED71B99a6C07C9396bF8BbD3a84E5e0c1bE) |
+| `0xbDCE3675961Fa31C1bCa64F31da8C6aa487964B5` | 2000 | [view](https://etherscan.io/address/0xbDCE3675961Fa31C1bCa64F31da8C6aa487964B5) |
 | `0x377840f973c919D01e7EeAA09632DD9B45Ff9d94` | 2000 | [view](https://etherscan.io/address/0x377840f973c919D01e7EeAA09632DD9B45Ff9d94) |
 | `0x0A1EeEeE307894e9f9463cB660fB40416f23Cf4e` | 2000 | [view](https://etherscan.io/address/0x0A1EeEeE307894e9f9463cB660fB40416f23Cf4e) |
 | `0x19986fcFbC5ef9b9e377fA8429C5A8D215cbE814` | 2000 | [view](https://etherscan.io/address/0x19986fcFbC5ef9b9e377fA8429C5A8D215cbE814) |
