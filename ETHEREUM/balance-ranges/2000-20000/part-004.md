@@ -1,13 +1,15 @@
 # Ethereum addresses: 2,000 to <20,000 ETH (Part 4/4)
 
-**Updated:** `2027-01-01 08:21:40 UTC`  
-**Addresses in this page:** `95`  
-**Addresses in this range:** `3,095`
+**Updated:** `2027-01-02 07:45:54 UTC`  
+**Addresses in this page:** `98`  
+**Addresses in this range:** `3,098`
 
 [Balance ranges](../../README.md) | [Previous](part-003.md)
 
 | Address | Balance (ETH) | Link |
 | :--- | ---: | :--- |
+| `0x42DDd014dC52BfBcC555325A40B516f4866A1Dd3` | 2000.000001 | [view](https://etherscan.io/address/0x42DDd014dC52BfBcC555325A40B516f4866A1Dd3) |
+| `0x5BDaf111601F62E2788127E55B23946BB49A936C` | 2000.000000002 | [view](https://etherscan.io/address/0x5BDaf111601F62E2788127E55B23946BB49A936C) |
 | `0x247dab250731C502A6a74169C0B057d58bBc297E` | 2000 | [view](https://etherscan.io/address/0x247dab250731C502A6a74169C0B057d58bBc297E) |
 | `0x21F62C6695F2Ce00A1B6b58377ec447Ad14485DB` | 2000 | [view](https://etherscan.io/address/0x21F62C6695F2Ce00A1B6b58377ec447Ad14485DB) |
 | `0xB6adeb45C0658ff1813c22B29ec0a117804027aA` | 2000 | [view](https://etherscan.io/address/0xB6adeb45C0658ff1813c22B29ec0a117804027aA) |
@@ -30,6 +32,7 @@
 | `0xad80b458a9eC40b4591d984ef39097120C154413` | 2000 | [view](https://etherscan.io/address/0xad80b458a9eC40b4591d984ef39097120C154413) |
 | `0x570808ba7cF505887CaED646694610882708F0e6` | 2000 | [view](https://etherscan.io/address/0x570808ba7cF505887CaED646694610882708F0e6) |
 | `0x8bae64C2030e3E69c7E07Ce2EEfA9B53e79cAE6a` | 2000 | [view](https://etherscan.io/address/0x8bae64C2030e3E69c7E07Ce2EEfA9B53e79cAE6a) |
+| `0x802ca205F8468ba0E511828dF0b5B8f59718d9A0` | 2000 | [view](https://etherscan.io/address/0x802ca205F8468ba0E511828dF0b5B8f59718d9A0) |
 | `0xa58Dd9D86f0D5fd553A4a9F819E864e2d0733F1C` | 2000 | [view](https://etherscan.io/address/0xa58Dd9D86f0D5fd553A4a9F819E864e2d0733F1C) |
 | `0xCA5C65CF07ee529e1c6dD0D100033023a0Ac9aF6` | 2000 | [view](https://etherscan.io/address/0xCA5C65CF07ee529e1c6dD0D100033023a0Ac9aF6) |
 | `0x81a3bC76D53eaee7037579b823592F07000C4629` | 2000 | [view](https://etherscan.io/address/0x81a3bC76D53eaee7037579b823592F07000C4629) |
